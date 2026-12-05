@@ -1,6 +1,9 @@
-## audio-filter-effects
-Based on the book "Designing Audio Effect Plugins in C++".
+# C++ projects for audio processing
 
+## audio-filter-effects
+Audio effects
+
+Based on the book "Designing Audio Effect Plugins in C++".  
 Build the tester binary, which uses a simple `miniaudio` player and applies low pass filter at 200 Hz to a sample audio.
 
 ## ffmpeg-tests
